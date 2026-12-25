@@ -1,0 +1,13 @@
+# Built binary
+/rtools
+/bin/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Test coverage
+coverage.out
